@@ -1,0 +1,110 @@
+.bigCard {
+  border: 1px solid #999;
+  border-radius: 4px;
+  padding: 2px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  width: 80px;
+  height: 130px;
+  font-size: 14px;
+}
+
+.smallCard {
+  border: 1px solid #999;
+  border-radius: 4px;
+  padding: 2px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  width: 50px;
+  height: 75px;
+  font-size: 11px;
+}
+
+.valueMark {
+  font-size: 8px;
+  color: black;
+  border: 2px solid darkslategray;
+  border-radius: 8px;
+  padding: 1px 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+}
+
+.actionLabel {
+  font-size: 10px;
+  color: black;
+  text-align: center;
+  margin: 0;
+}
+
+.actionName {
+  font-size: 12px;
+  font-weight: bold;
+  color: black;
+  text-align: center;
+  margin: 0;
+}
+
+.actionDescription {
+  font-size: 8px;
+  color: black;
+  text-align: center;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.moneyCircleSmall {
+  font-size: 0.65rem;
+  font-weight: bold;
+  border: 2px dashed black;
+  border-radius: 50%;
+  width: 70%;
+  aspect-ratio: 1/1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 8px auto 0;
+}
+
+.moneyCircleBig {
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: 2px dashed black;
+  border-radius: 50%;
+  width: 70%;
+  aspect-ratio: 1/1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 8px auto 0;
+}
+
+.rentCircle {
+  font-size: 0.6rem;
+  font-weight: bold;
+  border: 1.5px dotted black;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2px 0 4px 0;
+  padding: 4px 0;
+}
+
+.rentText {
+  background-color: white;
+  font-size: 0.6rem;
+  font-weight: bold;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 4px;
+}
